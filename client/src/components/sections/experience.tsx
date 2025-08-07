@@ -5,7 +5,7 @@ const experiences = [
   {
     title: "Volunteer Developer",
     company: "Shifa",
-    period: "2024 – Present",
+    period: "Jan 2025 – Present",
     description: "Developing Firebase backend solutions and UI components using Agile methodology for community mental health support platform.",
     color: "bg-[hsl(188,94%,42%)]"
   },
@@ -14,6 +14,20 @@ const experiences = [
     company: "FitForecast",
     period: "Mar – Apr 2024",
     description: "Built Next.js web application integrating weather APIs and image upload functionality for outfit recommendations based on weather conditions.",
+    color: "bg-[hsl(203,89%,53%)]"
+  },
+  {
+    title: "Volunteer Developer",
+    company: "MyCalculator App",
+    period: "Mar – Apr 2025",
+    description: "Designed and built a mobile calculator app using Expo, React Native, and TypeScript. Implemented three key modules: basic arithmetic calculator, graph generator for equations, and a unit converter with responsive UI/UX and accessibility focus.",
+    color: "bg-[hsl(188,94%,42%)]"
+  },
+  {
+    title: "Hardware Associate / Customer Service",
+    company: "RONA",
+    period: "Jun 2024 – Aug 2025",
+    description: "Delivered exceptional in-store customer service and product knowledge in tools, hardware, and seasonal departments. Assisted customers with DIY project guidance and managed POS transactions in a fast-paced retail environment.",
     color: "bg-[hsl(203,89%,53%)]"
   },
   {

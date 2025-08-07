@@ -32,46 +32,42 @@ export default function Resume() {
         >
           <Card className="bg-[hsl(229,39%,9%)] border-[hsl(218,27%,12%)] rounded-xl p-8 mb-8">
             <CardContent className="p-0">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div className="text-left">
-                  <h3 className="text-2xl font-semibold mb-4 text-[hsl(188,94%,42%)]">
-                    Education
-                  </h3>
-                  <Card className="bg-[hsl(227,71%,5%)]/50 rounded-lg">
-                    <CardContent className="p-4">
-                      <h4 className="text-lg font-medium text-[hsl(210,40%,98%)]">
-                        Software Development Diploma
-                      </h4>
-                      <p className="text-[hsl(215,16%,59%)]">
-                        Southern Alberta Institute of Technology (SAIT)
-                      </p>
-                      <p className="text-[hsl(215,16%,59%)] text-sm">
-                        2024 – 2025
-                      </p>
-                    </CardContent>
-                  </Card>
-                </div>
+              <div className="text-center">
+                <h3 className="text-2xl font-semibold mb-6 text-[hsl(188,94%,42%)]">
+                  Education
+                </h3>
+                <Card className="bg-[hsl(227,71%,5%)]/50 rounded-lg mb-8">
+                  <CardContent className="p-6">
+                    <h4 className="text-lg font-medium text-[hsl(210,40%,98%)]">
+                      Software Development Diploma
+                    </h4>
+                    <p className="text-[hsl(215,16%,59%)]">
+                      Southern Alberta Institute of Technology (SAIT)
+                    </p>
+                    <p className="text-[hsl(215,16%,59%)] text-sm">
+                      2024 – 2025
+                    </p>
+                  </CardContent>
+                </Card>
                 
-                <div className="text-center">
-                  <motion.div
-                    whileHover={{ scale: 1.1 }}
-                    transition={{ type: "spring", stiffness: 300 }}
-                  >
-                    <FileText className="text-6xl text-[hsl(188,94%,42%)] mb-4 mx-auto" />
-                  </motion.div>
-                  <p className="text-[hsl(215,16%,59%)] mb-6">
-                    Download my complete resume with detailed project descriptions, 
-                    technical skills, and professional experience.
-                  </p>
-                  <Button
-                    onClick={downloadResume}
-                    className="bg-gradient-to-r from-[hsl(188,94%,42%)] to-[hsl(203,89%,53%)] text-white px-8 py-4 rounded-lg font-semibold hover:scale-105 transition-all duration-300 shadow-lg"
-                    size="lg"
-                  >
-                    <Download className="mr-2 h-4 w-4" />
-                    Download PDF Resume
-                  </Button>
-                </div>
+                <motion.div
+                  whileHover={{ scale: 1.1 }}
+                  transition={{ type: "spring", stiffness: 300 }}
+                >
+                  <FileText className="text-6xl text-[hsl(188,94%,42%)] mb-4 mx-auto" />
+                </motion.div>
+                <p className="text-[hsl(215,16%,59%)] mb-6">
+                  Download my complete resume with detailed project descriptions, 
+                  technical skills, and professional experience.
+                </p>
+                <Button
+                  onClick={downloadResume}
+                  className="bg-gradient-to-r from-[hsl(188,94%,42%)] to-[hsl(203,89%,53%)] text-white px-8 py-4 rounded-lg font-semibold hover:scale-105 transition-all duration-300 shadow-lg"
+                  size="lg"
+                >
+                  <Download className="mr-2 h-4 w-4" />
+                  Download PDF Resume
+                </Button>
               </div>
             </CardContent>
           </Card>

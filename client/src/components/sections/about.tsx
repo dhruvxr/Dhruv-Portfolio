@@ -1,14 +1,6 @@
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
-import { Download } from "lucide-react";
 
 export default function About() {
-  const downloadResume = () => {
-    const link = document.createElement('a');
-    link.href = '/resume.pdf';
-    link.download = 'Dhruv_Pabbi_Resume.pdf';
-    link.click();
-  };
 
   return (
     <section id="about" className="py-24 px-6">
@@ -43,14 +35,6 @@ export default function About() {
               user-centric.
             </p>
             
-            <Button
-              onClick={downloadResume}
-              variant="outline"
-              className="gradient-border bg-[hsl(229,39%,9%)] text-[hsl(188,94%,42%)] px-6 py-3 rounded-lg font-semibold hover:bg-gradient-to-r hover:from-[hsl(188,94%,42%)] hover:to-[hsl(203,89%,53%)] hover:text-white transition-all duration-300"
-            >
-              <Download className="mr-2 h-4 w-4" />
-              Download Resume
-            </Button>
           </motion.div>
           
           <motion.div
