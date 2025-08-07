@@ -1,0 +1,82 @@
+Create a sleek, single-page personal portfolio website for Dhruv Pabbi, a Software Development student based in Calgary, Canada. The layout should use a dark theme, minimalist design, clean typography, soft animations, and a professional tone. No navigation tabs — everything should be stacked on one scrollable landing page. Use a dark background, white/grey text, and soft blue or teal accents."
+
+🎯 Page Content (Stacked Sections):
+1. Hero Section:
+Full-width intro
+
+Name: Dhruv Pabbi
+
+Title: Software Developer
+
+Tagline: “Building secure, scalable, and community-driven web & mobile apps.”
+
+Call-to-action button: “Explore My Work” (scrolls down)
+
+2. About Me:
+Short paragraph introducing Dhruv
+
+Software Development student at SAIT (Southern Alberta Institute of Technology)
+
+Passionate about mental health, community-driven tech, and full-stack app development
+
+Skilled in React, Firebase, Next.js, and React Native
+
+Include a small circular profile image and a button to download resume
+
+3. Projects:
+Show 3 projects in a clean card layout with titles, tech stack, description, and GitHub/demo buttons:
+
+Shifa (Mental Health App) – Mobile app with React Native and Firebase for community support
+
+FitForecast – Web app recommending outfits based on weather using Next.js and OpenWeatherMap API
+
+MyCalculator App – Expo-based mobile app with calculator, graph plotter, and unit converter
+
+4. Experience:
+Display timeline or stacked cards:
+
+Volunteer Developer, Shifa (2024–Present) – Firebase, UI, Agile, community mental health support
+
+Volunteer Developer, FitForecast (Mar–Apr 2024) – Next.js, weather APIs, image uploads
+
+Admin Intern, Equium Group (Apr–May 2024) – Data entry, tenant communication
+
+Social Media Manager, AMYgration (2023–Present) – Analytics-based content strategy
+
+5. Skills:
+Show tech stack in icons/tags format:
+
+Languages: JavaScript, Python, SQL
+
+Frameworks: React, React Native, Node.js, Next.js
+
+Tools: Firebase, Figma, Git, VS Code
+
+Concepts: REST APIs, UI/UX, CRUD, Agile, OOP
+
+6. Resume:
+Short section with a download button for PDF resume
+
+Education summary: SAIT – Software Development Diploma (2024–2025)
+
+7. Contact:
+Simple dark-themed contact form: Name, Email, Message
+
+Icons/links: GitHub, LinkedIn, Email
+
+8. Footer:
+“© 2025 Dhruv Pabbi – Built with passion”
+
+Inline social icons (LinkedIn, GitHub)
+
+Styling Notes:
+
+Keep all content in a single-page flow
+
+Use whitespace generously
+
+Use smooth scroll animations and hover effects
+
+Prioritize mobile and desktop responsiveness
+
+Use elegant sans-serif fonts (like Inter or Sora)
