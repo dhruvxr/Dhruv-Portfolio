@@ -80,34 +80,34 @@ export default function Contact() {
             
             <div className="space-y-4">
               <motion.a
-                href="https://github.com/dhruvpabbi"
+                href="https://github.com/dhruvxr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center text-[hsl(215,16%,59%)] hover:text-[hsl(188,94%,42%)] transition-colors duration-300"
                 whileHover={{ x: 10 }}
               >
                 <Github className="text-2xl mr-4" />
-                <span>github.com/dhruvpabbi</span>
+                <span>github.com/dhruvxr</span>
               </motion.a>
               
               <motion.a
-                href="https://linkedin.com/in/dhruvpabbi"
+                href="https://www.linkedin.com/in/dhruv-pabbi-b498172b9/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center text-[hsl(215,16%,59%)] hover:text-[hsl(188,94%,42%)] transition-colors duration-300"
                 whileHover={{ x: 10 }}
               >
                 <Linkedin className="text-2xl mr-4" />
-                <span>linkedin.com/in/dhruvpabbi</span>
+                <span>linkedin.com/in/dhruv-pabbi-b498172b9</span>
               </motion.a>
               
               <motion.a
-                href="mailto:dhruv.pabbi@example.com"
+                href="mailto:dhruvpabbi@gmail.com"
                 className="flex items-center text-[hsl(215,16%,59%)] hover:text-[hsl(188,94%,42%)] transition-colors duration-300"
                 whileHover={{ x: 10 }}
               >
                 <Mail className="text-2xl mr-4" />
-                <span>dhruv.pabbi@example.com</span>
+                <span>dhruvpabbi@gmail.com</span>
               </motion.a>
             </div>
           </motion.div>

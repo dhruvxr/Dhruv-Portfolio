@@ -2,16 +2,14 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Github, ExternalLink } from "lucide-react";
+import { Github } from "lucide-react";
 
 const projects = [
   {
     title: "Shifa",
     description: "Mobile app built with React Native and Firebase providing community support for mental health awareness and peer connections.",
-    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
     technologies: ["React Native", "Firebase", "Community"],
-    githubUrl: "#",
-    demoUrl: "#",
+    githubUrl: "https://github.com/dhruvxr/shifa",
     colors: {
       tech1: "bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)]",
       tech2: "bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)]",
@@ -21,10 +19,8 @@ const projects = [
   {
     title: "FitForecast",
     description: "Web application that recommends outfits based on weather conditions using Next.js and OpenWeatherMap API integration.",
-    image: "https://images.unsplash.com/photo-1504691342899-4d92b50853e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
     technologies: ["Next.js", "Weather API", "Fashion"],
-    githubUrl: "#",
-    demoUrl: "#",
+    githubUrl: "https://github.com/dhruvxr/fitforecast",
     colors: {
       tech1: "bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)]",
       tech2: "bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)]",
@@ -34,10 +30,8 @@ const projects = [
   {
     title: "MyCalculator App",
     description: "Comprehensive Expo-based mobile application featuring calculator functionality, graph plotting capabilities, and unit converter tools.",
-    image: "https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
     technologies: ["Expo", "React Native", "Math Tools"],
-    githubUrl: "#",
-    demoUrl: "#",
+    githubUrl: "https://github.com/dhruvxr/mycalculator",
     colors: {
       tech1: "bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)]",
       tech2: "bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)]",
@@ -70,15 +64,6 @@ export default function Projects() {
               viewport={{ once: true }}
             >
               <Card className="bg-[hsl(229,39%,9%)] border-[hsl(218,27%,12%)] rounded-xl hover:border-[hsl(188,94%,42%)]/50 transition-all duration-500 hover:transform hover:-translate-y-2 hover:shadow-xl hover:shadow-black/30 group">
-                <div className="relative overflow-hidden rounded-t-xl">
-                  <img
-                    src={project.image}
-                    alt={`${project.title} interface`}
-                    className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                </div>
-                
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold mb-3 text-[hsl(188,94%,42%)]">
                     {project.title}
@@ -103,27 +88,16 @@ export default function Projects() {
                     ))}
                   </div>
                   
-                  <div className="flex gap-3">
+                  <div className="flex justify-center">
                     <Button
                       asChild
                       variant="outline"
                       size="sm"
-                      className="flex-1 bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)] hover:bg-[hsl(188,94%,42%)] hover:text-white transition-colors duration-300 border-[hsl(188,94%,42%)]/30"
+                      className="bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)] hover:bg-[hsl(188,94%,42%)] hover:text-white transition-colors duration-300 border-[hsl(188,94%,42%)]/30 px-8"
                     >
                       <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
                         <Github className="mr-2 h-4 w-4" />
                         GitHub
-                      </a>
-                    </Button>
-                    <Button
-                      asChild
-                      variant="outline"
-                      size="sm"
-                      className="flex-1 bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)] hover:bg-[hsl(203,89%,53%)] hover:text-white transition-colors duration-300 border-[hsl(203,89%,53%)]/30"
-                    >
-                      <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        Demo
                       </a>
                     </Button>
                   </div>

@@ -44,10 +44,12 @@ export default function About() {
             viewport={{ once: true }}
             className="order-1 md:order-2 flex justify-center"
           >
-            <div className="w-64 h-64 rounded-full bg-gradient-to-br from-[hsl(188,94%,42%)]/30 to-[hsl(203,89%,53%)]/30 border-4 border-[hsl(188,94%,42%)]/30 shadow-2xl hover:scale-105 transition-transform duration-300 flex items-center justify-center">
-              <div className="w-56 h-56 rounded-full bg-[hsl(229,39%,9%)] flex items-center justify-center">
-                <span className="text-6xl font-bold gradient-text">DP</span>
-              </div>
+            <div className="w-64 h-64 rounded-full bg-gradient-to-br from-[hsl(188,94%,42%)]/30 to-[hsl(203,89%,53%)]/30 border-4 border-[hsl(188,94%,42%)]/30 shadow-2xl hover:scale-105 transition-transform duration-300 overflow-hidden">
+              <img
+                src="/profile.jpg"
+                alt="Dhruv Pabbi"
+                className="w-full h-full object-cover rounded-full"
+              />
             </div>
           </motion.div>
         </div>

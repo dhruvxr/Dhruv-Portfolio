@@ -36,19 +36,34 @@ export default function Resume() {
                 <h3 className="text-2xl font-semibold mb-6 text-[hsl(188,94%,42%)]">
                   Education
                 </h3>
-                <Card className="bg-[hsl(227,71%,5%)]/50 rounded-lg mb-8">
-                  <CardContent className="p-6">
-                    <h4 className="text-lg font-medium text-[hsl(210,40%,98%)]">
-                      Software Development Diploma
-                    </h4>
-                    <p className="text-[hsl(215,16%,59%)]">
-                      Southern Alberta Institute of Technology (SAIT)
-                    </p>
-                    <p className="text-[hsl(215,16%,59%)] text-sm">
-                      2024 – 2025
-                    </p>
-                  </CardContent>
-                </Card>
+                <div className="space-y-4 mb-8">
+                  <Card className="bg-[hsl(227,71%,5%)]/50 rounded-lg">
+                    <CardContent className="p-6">
+                      <h4 className="text-lg font-medium text-[hsl(210,40%,98%)]">
+                        Software Development Diploma
+                      </h4>
+                      <p className="text-[hsl(215,16%,59%)]">
+                        Southern Alberta Institute of Technology (SAIT)
+                      </p>
+                      <p className="text-[hsl(215,16%,59%)] text-sm">
+                        2024 – 2025
+                      </p>
+                    </CardContent>
+                  </Card>
+                  <Card className="bg-[hsl(227,71%,5%)]/50 rounded-lg">
+                    <CardContent className="p-6">
+                      <h4 className="text-lg font-medium text-[hsl(210,40%,98%)]">
+                        High School Diploma
+                      </h4>
+                      <p className="text-[hsl(215,16%,59%)]">
+                        Apeejay School, Jalandhar Punjab, India
+                      </p>
+                      <p className="text-[hsl(215,16%,59%)] text-sm">
+                        2019 – 2023
+                      </p>
+                    </CardContent>
+                  </Card>
+                </div>
                 
                 <motion.div
                   whileHover={{ scale: 1.1 }}

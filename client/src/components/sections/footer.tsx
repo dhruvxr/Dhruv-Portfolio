@@ -18,7 +18,7 @@ export default function Footer() {
           
           <div className="flex space-x-6">
             <motion.a
-              href="https://linkedin.com/in/dhruvpabbi"
+              href="https://www.linkedin.com/in/dhruv-pabbi-b498172b9/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[hsl(215,16%,59%)] hover:text-[hsl(188,94%,42%)] transition-colors duration-300"
@@ -28,7 +28,7 @@ export default function Footer() {
               <Linkedin className="text-xl" />
             </motion.a>
             <motion.a
-              href="https://github.com/dhruvpabbi"
+              href="https://github.com/dhruvxr"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[hsl(215,16%,59%)] hover:text-[hsl(188,94%,42%)] transition-colors duration-300"

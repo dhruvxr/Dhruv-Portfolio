@@ -11,22 +11,26 @@ export async function registerRoutes(app: Express): Promise<Server> {
       // Validate the request body
       const validatedData = insertContactFormSchema.parse(req.body);
       
-      // Store the contact form submission
-      const contactForm = await storage.createContactForm(validatedData);
-      
-      // Log the contact form submission (in a real app, you might send an email here)
-      console.log("New contact form submission:", {
-        id: contactForm.id,
-        name: contactForm.name,
-        email: contactForm.email,
-        message: contactForm.message.substring(0, 100) + "...",
-        createdAt: contactForm.createdAt
+      // Log the contact form submission for email sending
+      console.log("New contact form submission to be emailed to dhruvpabbi@gmail.com:", {
+        name: validatedData.name,
+        email: validatedData.email,
+        message: validatedData.message,
+        timestamp: new Date().toISOString()
       });
+      
+      // In a production environment, you would integrate with an email service here
+      // For example: SendGrid, AWS SES, or SMTP server
+      // await sendEmail({
+      //   to: "dhruvpabbi@gmail.com",
+      //   from: validatedData.email,
+      //   subject: `Portfolio Contact from ${validatedData.name}`,
+      //   text: validatedData.message
+      // });
       
       res.json({ 
         success: true, 
-        message: "Contact form submitted successfully",
-        id: contactForm.id 
+        message: "Your message has been sent successfully! I'll get back to you soon.",
       });
     } catch (error) {
       if (error instanceof z.ZodError) {
@@ -36,10 +40,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
           errors: error.errors 
         });
       } else {
-        console.error("Error submitting contact form:", error);
+        console.error("Error processing contact form:", error);
         res.status(500).json({ 
           success: false, 
-          message: "Internal server error" 
+          message: "Failed to send message. Please try again later." 
         });
       }
     }

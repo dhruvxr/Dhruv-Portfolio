@@ -9,6 +9,8 @@ const skillCategories = [
     skills: [
       { name: "JavaScript", color: "bg-yellow-500/20 text-yellow-400" },
       { name: "Python", color: "bg-blue-500/20 text-blue-400" },
+      { name: "HTML", color: "bg-red-500/20 text-red-400" },
+      { name: "CSS", color: "bg-purple-500/20 text-purple-400" },
       { name: "SQL", color: "bg-orange-500/20 text-orange-400" }
     ]
   },

@@ -12,7 +12,7 @@ const experiences = [
   {
     title: "Volunteer Developer",
     company: "FitForecast",
-    period: "Mar – Apr 2024",
+    period: "Mar – Apr 2025",
     description: "Built Next.js web application integrating weather APIs and image upload functionality for outfit recommendations based on weather conditions.",
     color: "bg-[hsl(203,89%,53%)]"
   },
