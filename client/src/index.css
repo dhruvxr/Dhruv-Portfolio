@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --background: hsl(210, 16%, 6%);
+  --foreground: hsl(210, 6%, 91%);
+  --card: hsl(210, 14%, 10%);
+  --card-foreground: hsl(210, 6%, 85%);
+  --popover: hsl(210, 16%, 6%);
+  --popover-foreground: hsl(210, 6%, 91%);
+  --primary: hsl(188, 94%, 42%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 15%, 95%);
+  --secondary-foreground: hsl(210, 25%, 8%);
+  --muted: hsl(210, 16%, 9%);
+  --muted-foreground: hsl(210, 4%, 46%);
+  --accent: hsl(203, 89%, 53%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(356, 91%, 54%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 6%, 15%);
+  --input: hsl(208, 28%, 18%);
+  --ring: hsl(203, 89%, 53%);
+  --chart-1: hsl(203, 89%, 53%);
+  --chart-2: hsl(160, 100%, 36%);
+  --chart-3: hsl(42, 93%, 56%);
+  --chart-4: hsl(147, 79%, 42%);
+  --chart-5: hsl(341, 75%, 51%);
+  --sidebar: hsl(210, 14%, 10%);
+  --sidebar-foreground: hsl(210, 6%, 85%);
+  --sidebar-primary: hsl(203, 89%, 53%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(206, 70%, 8%);
+  --sidebar-accent-foreground: hsl(204, 88%, 53%);
+  --sidebar-border: hsl(206, 26%, 26%);
+  --sidebar-ring: hsl(203, 89%, 53%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00), 0px 1px 2px -1px hsl(203, 89%, 53% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00), 0px 1px 2px -1px hsl(203, 89%, 53% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00), 0px 2px 4px -1px hsl(203, 89%, 53% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00), 0px 4px 6px -1px hsl(203, 89%, 53% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00), 0px 8px 10px -1px hsl(203, 89%, 53% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(203, 89%, 53% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  
+  /* Custom colors for the portfolio */
+  --dark-primary: hsl(227, 71%, 5%);
+  --dark-secondary: hsl(229, 39%, 9%);
+  --dark-tertiary: hsl(218, 27%, 12%);
+  --accent-cyan: hsl(188, 94%, 42%);
+  --accent-blue: hsl(203, 89%, 53%);
+  --text-primary: hsl(210, 40%, 98%);
+  --text-secondary: hsl(215, 16%, 59%);
+}
+
+.dark {
+  --background: hsl(210, 16%, 6%);
+  --foreground: hsl(210, 6%, 91%);
+  --card: hsl(210, 14%, 10%);
+  --card-foreground: hsl(210, 6%, 85%);
+  --popover: hsl(210, 16%, 6%);
+  --popover-foreground: hsl(210, 6%, 91%);
+  --primary: hsl(188, 94%, 42%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 15%, 95%);
+  --secondary-foreground: hsl(210, 25%, 8%);
+  --muted: hsl(210, 16%, 9%);
+  --muted-foreground: hsl(210, 4%, 46%);
+  --accent: hsl(203, 89%, 53%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(356, 91%, 54%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 6%, 15%);
+  --input: hsl(208, 28%, 18%);
+  --ring: hsl(203, 89%, 53%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-[hsl(188,94%,42%)] to-[hsl(203,89%,53%)] bg-clip-text text-transparent;
+  }
+  
+  .gradient-border {
+    background: linear-gradient(45deg, hsl(188, 94%, 42%), hsl(203, 89%, 53%)) padding-box,
+                linear-gradient(45deg, hsl(188, 94%, 42%), hsl(203, 89%, 53%)) border-box;
+    border: 2px solid transparent;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-fadeInUp {
+    animation: fadeInUp 0.6s ease-out;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

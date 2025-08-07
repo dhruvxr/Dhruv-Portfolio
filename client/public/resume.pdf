@@ -1,0 +1,4 @@
+This is a placeholder for the actual resume PDF file. 
+In a real implementation, you would place Dhruv Pabbi's actual resume PDF file here.
+The file should be named 'resume.pdf' and placed in the client/public directory.
+This will make it accessible at the '/resume.pdf' URL for download functionality.
