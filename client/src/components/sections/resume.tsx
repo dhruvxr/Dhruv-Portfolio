@@ -59,7 +59,7 @@ export default function Resume() {
                         Apeejay School, Jalandhar Punjab, India
                       </p>
                       <p className="text-[hsl(215,16%,59%)] text-sm">
-                        2019 – 2023
+                        2020 – 2023
                       </p>
                     </CardContent>
                   </Card>

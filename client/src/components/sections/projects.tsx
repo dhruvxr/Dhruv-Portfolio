@@ -9,7 +9,7 @@ const projects = [
     title: "Shifa",
     description: "Mobile app built with React Native and Firebase providing community support for mental health awareness and peer connections.",
     technologies: ["React Native", "Firebase", "Community"],
-    githubUrl: "https://github.com/dhruvxr/shifa",
+    githubUrl: "https://github.com/Pushpreet01/Shifa",
     colors: {
       tech1: "bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)]",
       tech2: "bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)]",
@@ -20,7 +20,7 @@ const projects = [
     title: "FitForecast",
     description: "Web application that recommends outfits based on weather conditions using Next.js and OpenWeatherMap API integration.",
     technologies: ["Next.js", "Weather API", "Fashion"],
-    githubUrl: "https://github.com/dhruvxr/fitforecast",
+    githubUrl: "https://github.com/dhruvxr/FitForecast",
     colors: {
       tech1: "bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)]",
       tech2: "bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)]",
@@ -31,7 +31,7 @@ const projects = [
     title: "MyCalculator App",
     description: "Comprehensive Expo-based mobile application featuring calculator functionality, graph plotting capabilities, and unit converter tools.",
     technologies: ["Expo", "React Native", "Math Tools"],
-    githubUrl: "https://github.com/dhruvxr/mycalculator",
+    githubUrl: "https://github.com/dhruvxr/MyCalc",
     colors: {
       tech1: "bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)]",
       tech2: "bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)]",
