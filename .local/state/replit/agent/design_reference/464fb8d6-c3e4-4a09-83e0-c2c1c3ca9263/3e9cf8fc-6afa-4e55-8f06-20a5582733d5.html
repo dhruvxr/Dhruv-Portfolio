@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Pabbi - Software Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        'dark-primary': '#0B0B0F',
+                        'dark-secondary': '#161622',
+                        'dark-tertiary': '#1E293B',
+                        'accent-cyan': '#06B6D4',
+                        'accent-blue': '#0EA5E9',
+                        'text-primary': '#F8FAFC',
+                        'text-secondary': '#94A3B8'
+                    },
+                    animation: {
+                        'fadeInUp': 'fadeInUp 0.6s ease-out',
+                        'float': 'float 6s ease-in-out infinite'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .gradient-border {
+            background: linear-gradient(45deg, #06B6D4, #0EA5E9) padding-box,
+                        linear-gradient(45deg, #06B6D4, #0EA5E9) border-box;
+            border: 2px solid transparent;
+        }
+        
+        .skill-tag:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(6, 182, 212, 0.2);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-dark-primary text-text-primary font-inter leading-relaxed overflow-x-hidden">
+    
+    <!-- @COMPONENT: HeroSection -->
+    <section id="hero" class="min-h-screen flex items-center justify-center px-6 relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-accent-cyan/10 via-transparent to-accent-blue/5"></div>
+        <div class="text-center z-10 max-w-4xl mx-auto">
+            <!-- Floating decorative elements -->
+            <div class="absolute top-20 left-10 w-20 h-20 bg-accent-cyan/20 rounded-full animate-float"></div>
+            <div class="absolute bottom-32 right-16 w-16 h-16 bg-accent-blue/20 rounded-full animate-float" style="animation-delay: -3s;"></div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-accent-cyan to-accent-blue bg-clip-text text-transparent">
+                Dhruv Pabbi
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-light mb-8 text-text-secondary">
+                Software Developer
+            </h2>
+            <p class="text-lg md:text-xl mb-12 text-text-secondary max-w-2xl mx-auto">
+                Building secure, scalable, and community-driven web & mobile apps.
+            </p>
+            
+            <button onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})" 
+                    class="bg-gradient-to-r from-accent-cyan to-accent-blue text-white px-8 py-4 rounded-full font-semibold hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-cyan-500/25" 
+                    data-event="click:scrollToAbout">
+                Explore My Work
+                <i class="fas fa-arrow-down ml-2"></i>
+            </button>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-accent-cyan text-xl"></i>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: HeroSection -->
+
+    <!-- @COMPONENT: AboutSection -->
+    <section id="about" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 bg-gradient-to-r from-accent-cyan to-accent-blue bg-clip-text text-transparent">
+                About Me
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <p class="text-lg text-text-secondary mb-6 leading-relaxed">
+                        I'm a passionate Software Development student at SAIT (Southern Alberta Institute of Technology), 
+                        based in Calgary, Canada. My journey in tech is driven by a deep commitment to mental health awareness 
+                        and creating community-driven solutions that make a real difference.
+                    </p>
+                    
+                    <p class="text-lg text-text-secondary mb-8 leading-relaxed">
+                        I specialize in full-stack development with expertise in React, Firebase, Next.js, and React Native. 
+                        I believe in building applications that are not just functional, but also secure, scalable, and 
+                        user-centric.
+                    </p>
+                    
+                    <button class="gradient-border bg-dark-secondary text-accent-cyan px-6 py-3 rounded-lg font-semibold hover:bg-gradient-to-r hover:from-accent-cyan hover:to-accent-blue hover:text-white transition-all duration-300" 
+                            data-event="click:downloadResume" 
+                            data-implementation="Should trigger PDF download">
+                        <i class="fas fa-download mr-2"></i>
+                        Download Resume
+                    </button>
+                </div>
+                
+                <div class="order-1 md:order-2 flex justify-center">
+                    <!-- Professional headshot placeholder - Calgary cityscape in background -->
+                    <img data-mock-image="true" 
+                         src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400" 
+                         alt="Dhruv Pabbi profile photo" 
+                         class="w-64 h-64 rounded-full object-cover border-4 border-accent-cyan/30 shadow-2xl hover:scale-105 transition-transform duration-300" 
+                         data-implementation="Replace with actual profile photo" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: AboutSection -->
+
+    <!-- @COMPONENT: ProjectsSection -->
+    <section id="projects" class="py-24 px-6 bg-dark-secondary/30">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 bg-gradient-to-r from-accent-cyan to-accent-blue bg-clip-text text-transparent">
+                Featured Projects
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: projects.map(project => ( -->
+                
+                <!-- Project 1: Shifa -->
+                <div class="project-card bg-dark-secondary border border-dark-tertiary rounded-xl p-6 hover:border-accent-cyan/50 transition-all duration-500">
+                    <!-- Mental health app interface mockup -->
+                    <img data-mock-image="true" 
+                         src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="Shifa mental health app interface" 
+                         class="w-full h-48 object-cover rounded-lg mb-6" />
+                    
+                    <h3 class="text-xl font-semibold mb-3 text-accent-cyan">Shifa</h3>
+                    <p class="text-text-secondary mb-4">
+                        Mobile app built with React Native and Firebase providing community support 
+                        for mental health awareness and peer connections.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-accent-cyan/20 text-accent-cyan px-2 py-1 rounded text-sm">React Native</span>
+                        <span class="bg-accent-blue/20 text-accent-blue px-2 py-1 rounded text-sm">Firebase</span>
+                        <span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded text-sm">Community</span>
+                    </div>
+                    
+                    <div class="flex gap-3">
+                        <a href="#" class="flex-1 bg-accent-cyan/20 text-accent-cyan text-center py-2 rounded-lg hover:bg-accent-cyan hover:text-white transition-colors duration-300" 
+                           data-bind="project.githubUrl" 
+                           data-implementation="Link to actual GitHub repository">
+                            <i class="fab fa-github mr-2"></i>GitHub
+                        </a>
+                        <a href="#" class="flex-1 bg-accent-blue/20 text-accent-blue text-center py-2 rounded-lg hover:bg-accent-blue hover:text-white transition-colors duration-300" 
+                           data-bind="project.demoUrl" 
+                           data-implementation="Link to live demo">
+                            <i class="fas fa-external-link-alt mr-2"></i>Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: FitForecast -->
+                <div class="project-card bg-dark-secondary border border-dark-tertiary rounded-xl p-6 hover:border-accent-cyan/50 transition-all duration-500">
+                    <!-- Weather and fashion app interface -->
+                    <img data-mock-image="true" 
+                         src="https://images.unsplash.com/photo-1504691342899-4d92b50853e1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="FitForecast weather and outfit recommendation interface" 
+                         class="w-full h-48 object-cover rounded-lg mb-6" />
+                    
+                    <h3 class="text-xl font-semibold mb-3 text-accent-cyan">FitForecast</h3>
+                    <p class="text-text-secondary mb-4">
+                        Web application that recommends outfits based on weather conditions 
+                        using Next.js and OpenWeatherMap API integration.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-accent-cyan/20 text-accent-cyan px-2 py-1 rounded text-sm">Next.js</span>
+                        <span class="bg-accent-blue/20 text-accent-blue px-2 py-1 rounded text-sm">Weather API</span>
+                        <span class="bg-green-500/20 text-green-400 px-2 py-1 rounded text-sm">Fashion</span>
+                    </div>
+                    
+                    <div class="flex gap-3">
+                        <a href="#" class="flex-1 bg-accent-cyan/20 text-accent-cyan text-center py-2 rounded-lg hover:bg-accent-cyan hover:text-white transition-colors duration-300" 
+                           data-bind="project.githubUrl">
+                            <i class="fab fa-github mr-2"></i>GitHub
+                        </a>
+                        <a href="#" class="flex-1 bg-accent-blue/20 text-accent-blue text-center py-2 rounded-lg hover:bg-accent-blue hover:text-white transition-colors duration-300" 
+                           data-bind="project.demoUrl">
+                            <i class="fas fa-external-link-alt mr-2"></i>Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: MyCalculator App -->
+                <div class="project-card bg-dark-secondary border border-dark-tertiary rounded-xl p-6 hover:border-accent-cyan/50 transition-all duration-500">
+                    <!-- Calculator and graphing interface -->
+                    <img data-mock-image="true" 
+                         src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="Calculator app with mathematical graphs and calculations" 
+                         class="w-full h-48 object-cover rounded-lg mb-6" />
+                    
+                    <h3 class="text-xl font-semibold mb-3 text-accent-cyan">MyCalculator App</h3>
+                    <p class="text-text-secondary mb-4">
+                        Comprehensive Expo-based mobile application featuring calculator functionality, 
+                        graph plotting capabilities, and unit converter tools.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-accent-cyan/20 text-accent-cyan px-2 py-1 rounded text-sm">Expo</span>
+                        <span class="bg-accent-blue/20 text-accent-blue px-2 py-1 rounded text-sm">React Native</span>
+                        <span class="bg-orange-500/20 text-orange-400 px-2 py-1 rounded text-sm">Math Tools</span>
+                    </div>
+                    
+                    <div class="flex gap-3">
+                        <a href="#" class="flex-1 bg-accent-cyan/20 text-accent-cyan text-center py-2 rounded-lg hover:bg-accent-cyan hover:text-white transition-colors duration-300" 
+                           data-bind="project.githubUrl">
+                            <i class="fab fa-github mr-2"></i>GitHub
+                        </a>
+                        <a href="#" class="flex-1 bg-accent-blue/20 text-accent-blue text-center py-2 rounded-lg hover:bg-accent-blue hover:text-white transition-colors duration-300" 
+                           data-bind="project.demoUrl">
+                            <i class="fas fa-external-link-alt mr-2"></i>Demo
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ProjectsSection -->
+
+    <!-- @COMPONENT: ExperienceSection -->
+    <section id="experience" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 bg-gradient-to-r from-accent-cyan to-accent-blue bg-clip-text text-transparent">
+                Experience
+            </h2>
+            
+            <div class="relative">
+                <!-- Timeline line -->
+                <div class="absolute left-6 md:left-1/2 h-full w-0.5 bg-gradient-to-b from-accent-cyan to-accent-blue transform md:-translate-x-1/2"></div>
+                
+                <!-- @MAP: experiences.map(experience => ( -->
+                
+                <!-- Experience 1: Shifa Volunteer Developer -->
+                <div class="relative flex items-center mb-12">
+                    <div class="absolute left-4 md:left-1/2 w-4 h-4 bg-accent-cyan rounded-full transform md:-translate-x-1/2 border-4 border-dark-primary"></div>
+                    <div class="ml-12 md:ml-0 md:w-1/2 md:pr-8 md:text-right">
+                        <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6 hover:border-accent-cyan/50 transition-colors duration-300">
+                            <h3 class="text-xl font-semibold text-accent-cyan mb-2">Volunteer Developer</h3>
+                            <h4 class="text-lg font-medium mb-2">Shifa</h4>
+                            <p class="text-text-secondary text-sm mb-3">2024 – Present</p>
+                            <p class="text-text-secondary">
+                                Developing Firebase backend solutions and UI components using Agile methodology 
+                                for community mental health support platform.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 2: FitForecast Volunteer Developer -->
+                <div class="relative flex items-center mb-12">
+                    <div class="absolute left-4 md:left-1/2 w-4 h-4 bg-accent-blue rounded-full transform md:-translate-x-1/2 border-4 border-dark-primary"></div>
+                    <div class="ml-12 md:ml-0 md:w-1/2 md:pl-8 md:ml-auto">
+                        <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6 hover:border-accent-cyan/50 transition-colors duration-300">
+                            <h3 class="text-xl font-semibold text-accent-cyan mb-2">Volunteer Developer</h3>
+                            <h4 class="text-lg font-medium mb-2">FitForecast</h4>
+                            <p class="text-text-secondary text-sm mb-3">Mar – Apr 2024</p>
+                            <p class="text-text-secondary">
+                                Built Next.js web application integrating weather APIs and image upload functionality 
+                                for outfit recommendations based on weather conditions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 3: Admin Intern -->
+                <div class="relative flex items-center mb-12">
+                    <div class="absolute left-4 md:left-1/2 w-4 h-4 bg-accent-cyan rounded-full transform md:-translate-x-1/2 border-4 border-dark-primary"></div>
+                    <div class="ml-12 md:ml-0 md:w-1/2 md:pr-8 md:text-right">
+                        <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6 hover:border-accent-cyan/50 transition-colors duration-300">
+                            <h3 class="text-xl font-semibold text-accent-cyan mb-2">Admin Intern</h3>
+                            <h4 class="text-lg font-medium mb-2">Equium Group</h4>
+                            <p class="text-text-secondary text-sm mb-3">Apr – May 2024</p>
+                            <p class="text-text-secondary">
+                                Managed data entry processes and facilitated tenant communication systems 
+                                to improve operational efficiency.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 4: Social Media Manager -->
+                <div class="relative flex items-center mb-12">
+                    <div class="absolute left-4 md:left-1/2 w-4 h-4 bg-accent-blue rounded-full transform md:-translate-x-1/2 border-4 border-dark-primary"></div>
+                    <div class="ml-12 md:ml-0 md:w-1/2 md:pl-8 md:ml-auto">
+                        <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6 hover:border-accent-cyan/50 transition-colors duration-300">
+                            <h3 class="text-xl font-semibold text-accent-cyan mb-2">Social Media Manager</h3>
+                            <h4 class="text-lg font-medium mb-2">AMYgration</h4>
+                            <p class="text-text-secondary text-sm mb-3">2023 – Present</p>
+                            <p class="text-text-secondary">
+                                Developing analytics-based content strategies and managing social media presence 
+                                to increase engagement and reach.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ExperienceSection -->
+
+    <!-- @COMPONENT: SkillsSection -->
+    <section id="skills" class="py-24 px-6 bg-dark-secondary/30">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 bg-gradient-to-r from-accent-cyan to-accent-blue bg-clip-text text-transparent">
+                Skills & Technologies
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Languages -->
+                <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-6 text-accent-cyan">
+                        <i class="fas fa-code mr-2"></i>Languages
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="skill-tag bg-yellow-500/20 text-yellow-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fab fa-js-square mr-2"></i>JavaScript
+                        </div>
+                        <div class="skill-tag bg-blue-500/20 text-blue-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fab fa-python mr-2"></i>Python
+                        </div>
+                        <div class="skill-tag bg-orange-500/20 text-orange-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-database mr-2"></i>SQL
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks -->
+                <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-6 text-accent-cyan">
+                        <i class="fas fa-layer-group mr-2"></i>Frameworks
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="skill-tag bg-cyan-500/20 text-cyan-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fab fa-react mr-2"></i>React
+                        </div>
+                        <div class="skill-tag bg-purple-500/20 text-purple-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fab fa-react mr-2"></i>React Native
+                        </div>
+                        <div class="skill-tag bg-green-500/20 text-green-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fab fa-node-js mr-2"></i>Node.js
+                        </div>
+                        <div class="skill-tag bg-gray-500/20 text-gray-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-layer-group mr-2"></i>Next.js
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-6 text-accent-cyan">
+                        <i class="fas fa-tools mr-2"></i>Tools
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="skill-tag bg-yellow-500/20 text-yellow-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-fire mr-2"></i>Firebase
+                        </div>
+                        <div class="skill-tag bg-pink-500/20 text-pink-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-pencil-ruler mr-2"></i>Figma
+                        </div>
+                        <div class="skill-tag bg-red-500/20 text-red-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fab fa-git-alt mr-2"></i>Git
+                        </div>
+                        <div class="skill-tag bg-blue-500/20 text-blue-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-code mr-2"></i>VS Code
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concepts -->
+                <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-6 text-accent-cyan">
+                        <i class="fas fa-lightbulb mr-2"></i>Concepts
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="skill-tag bg-green-500/20 text-green-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-exchange-alt mr-2"></i>REST APIs
+                        </div>
+                        <div class="skill-tag bg-purple-500/20 text-purple-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-palette mr-2"></i>UI/UX
+                        </div>
+                        <div class="skill-tag bg-orange-500/20 text-orange-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-sync mr-2"></i>CRUD
+                        </div>
+                        <div class="skill-tag bg-cyan-500/20 text-cyan-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-users mr-2"></i>Agile
+                        </div>
+                        <div class="skill-tag bg-indigo-500/20 text-indigo-400 px-3 py-2 rounded-lg text-center transition-all duration-300 cursor-pointer">
+                            <i class="fas fa-cube mr-2"></i>OOP
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: SkillsSection -->
+
+    <!-- @COMPONENT: ResumeSection -->
+    <section id="resume" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8 bg-gradient-to-r from-accent-cyan to-accent-blue bg-clip-text text-transparent">
+                Resume
+            </h2>
+            
+            <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-8 mb-8">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="text-left">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent-cyan">Education</h3>
+                        <div class="bg-dark-primary/50 rounded-lg p-4">
+                            <h4 class="text-lg font-medium text-text-primary">Software Development Diploma</h4>
+                            <p class="text-text-secondary">Southern Alberta Institute of Technology (SAIT)</p>
+                            <p class="text-text-secondary text-sm">2024 – 2025</p>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <i class="fas fa-file-pdf text-6xl text-accent-cyan mb-4"></i>
+                        <p class="text-text-secondary mb-6">
+                            Download my complete resume with detailed project descriptions, 
+                            technical skills, and professional experience.
+                        </p>
+                        <button class="bg-gradient-to-r from-accent-cyan to-accent-blue text-white px-8 py-4 rounded-lg font-semibold hover:scale-105 transition-all duration-300 shadow-lg" 
+                                data-event="click:downloadPDFResume" 
+                                data-implementation="Should trigger PDF download with proper filename">
+                            <i class="fas fa-download mr-2"></i>
+                            Download PDF Resume
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ResumeSection -->
+
+    <!-- @COMPONENT: ContactSection -->
+    <section id="contact" class="py-24 px-6 bg-dark-secondary/30">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 bg-gradient-to-r from-accent-cyan to-accent-blue bg-clip-text text-transparent">
+                Get In Touch
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6 text-accent-cyan">Let's Connect</h3>
+                    <p class="text-lg text-text-secondary mb-8">
+                        I'm always interested in new opportunities and collaborations. 
+                        Whether you want to discuss a project, job opportunity, or just say hello, 
+                        feel free to reach out!
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <a href="https://github.com/dhruvpabbi" 
+                           class="flex items-center text-text-secondary hover:text-accent-cyan transition-colors duration-300" 
+                           data-bind="contact.githubUrl">
+                            <i class="fab fa-github text-2xl mr-4"></i>
+                            <span>github.com/dhruvpabbi</span>
+                        </a>
+                        
+                        <a href="https://linkedin.com/in/dhruvpabbi" 
+                           class="flex items-center text-text-secondary hover:text-accent-cyan transition-colors duration-300" 
+                           data-bind="contact.linkedinUrl">
+                            <i class="fab fa-linkedin text-2xl mr-4"></i>
+                            <span>linkedin.com/in/dhruvpabbi</span>
+                        </a>
+                        
+                        <a href="mailto:dhruv.pabbi@example.com" 
+                           class="flex items-center text-text-secondary hover:text-accent-cyan transition-colors duration-300" 
+                           data-bind="contact.email">
+                            <i class="fas fa-envelope text-2xl mr-4"></i>
+                            <span>dhruv.pabbi@example.com</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-dark-secondary border border-dark-tertiary rounded-xl p-6">
+                    <form class="space-y-6" data-event="submit:handleContactForm" data-implementation="Should handle form validation and submission">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-text-secondary mb-2">Name</label>
+                            <input type="text" 
+                                   id="name" 
+                                   name="name" 
+                                   data-mock="true"
+                                   class="w-full bg-dark-primary border border-dark-tertiary rounded-lg px-4 py-3 text-text-primary focus:border-accent-cyan focus:outline-none transition-colors duration-300" 
+                                   placeholder="Your name" 
+                                   required>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-text-secondary mb-2">Email</label>
+                            <input type="email" 
+                                   id="email" 
+                                   name="email" 
+                                   data-mock="true"
+                                   class="w-full bg-dark-primary border border-dark-tertiary rounded-lg px-4 py-3 text-text-primary focus:border-accent-cyan focus:outline-none transition-colors duration-300" 
+                                   placeholder="your.email@example.com" 
+                                   required>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-text-secondary mb-2">Message</label>
+                            <textarea id="message" 
+                                      name="message" 
+                                      rows="4" 
+                                      data-mock="true"
+                                      class="w-full bg-dark-primary border border-dark-tertiary rounded-lg px-4 py-3 text-text-primary focus:border-accent-cyan focus:outline-none transition-colors duration-300 resize-none" 
+                                      placeholder="Tell me about your project or just say hello!" 
+                                      required></textarea>
+                        </div>
+                        
+                        <button type="submit" 
+                                class="w-full bg-gradient-to-r from-accent-cyan to-accent-blue text-white py-3 rounded-lg font-semibold hover:scale-105 transition-all duration-300 shadow-lg">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ContactSection -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="py-12 px-6 border-t border-dark-tertiary">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-text-secondary mb-4 md:mb-0">
+                    © 2025 Dhruv Pabbi – Built with passion
+                </p>
+                
+                <div class="flex space-x-6">
+                    <a href="https://linkedin.com/in/dhruvpabbi" 
+                       class="text-text-secondary hover:text-accent-cyan transition-colors duration-300" 
+                       data-bind="footer.linkedinUrl">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                    <a href="https://github.com/dhruvpabbi" 
+                       class="text-text-secondary hover:text-accent-cyan transition-colors duration-300" 
+                       data-bind="footer.githubUrl">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // TODO: Implement smooth scrolling enhancements
+        // TODO: Add intersection observer for animation triggers
+        // TODO: Implement form validation and submission logic
+        // TODO: Add resume download functionality
+        // TODO: Connect social media links to actual profiles
+        
+        (function() {
+            // Smooth scrolling enhancement for better UX
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Simple fade-in animation on scroll (placeholder for intersection observer)
+            window.addEventListener('scroll', function() {
+                const elements = document.querySelectorAll('.project-card, .skill-tag');
+                elements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.style.opacity = '1';
+                        element.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+
+            // Initialize elements for animation
+            document.querySelectorAll('.project-card, .skill-tag').forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(20px)';
+                element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            });
+        })();
+    </script>
+</body>
+</html>
