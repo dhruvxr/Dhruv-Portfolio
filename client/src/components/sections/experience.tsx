@@ -3,45 +3,52 @@ import { Card, CardContent } from "@/components/ui/card";
 
 const experiences = [
   {
-    title: "Volunteer Developer",
-    company: "Shifa",
-    period: "Jan 2025 – Present",
-    description: "Developing Firebase backend solutions and UI components using Agile methodology for community mental health support platform.",
+    title: "Wireless Consultant Lead",
+    company: "Staples, Calgary, AB",
+    period: "Aug 2025 – Sep 2026",
+    description: "Troubleshot hardware and software issues on laptops, mobile devices, and smartphones, and resolved connectivity, network, and configuration problems for customers. Delivered sales and customer service on wireless plans and devices while meeting sales targets. Supervised a team of 4 associates and trained new staff.",
     color: "bg-[hsl(188,94%,42%)]"
   },
   {
-    title: "Volunteer Developer",
+    title: "Volunteer Devloper",
+    company: "Shifa, Calgary Islamic Association",
+    period: "Jan 2025 – Aug 2025",
+    description: "Delivered a mobile-first app supporting mental health and addiction resources, building registration forms, community event listings, and resource modules with React Native, Figma, and Firebase. Took part in Agile standups, sprint reviews, and client documentation.",
+    color: "bg-[hsl(188,94%,42%)]"
+  },
+  {
+    title: "Volunteer Devloper",
+    company: "Choom.AI",
+    period: "May 2025 – Aug 2025",
+    description: "Delivered a real-time AI speech transcription platform with AI question detection and response generation using Azure OpenAI. Built a React + TypeScript app with Azure Speech Services and a Chrome/Firefox extension for transcription across web pages with session sync.",
+    color: "bg-[hsl(203,89%,53%)]"
+  },
+  {
+    title: "Volunteer Devloper",
     company: "FitForecast",
-    period: "Mar – Apr 2025",
-    description: "Built Next.js web application integrating weather APIs and image upload functionality for outfit recommendations based on weather conditions.",
-    color: "bg-[hsl(203,89%,53%)]"
-  },
-  {
-    title: "Volunteer Developer",
-    company: "MyCalculator App",
-    period: "Mar – Apr 2025",
-    description: "Designed and built a mobile calculator app using Expo, React Native, and TypeScript. Implemented three key modules: basic arithmetic calculator, graph generator for equations, and a unit converter with responsive UI/UX and accessibility focus.",
+    period: "Mar 2025 – Apr 2025",
+    description: "Built a responsive web app that recommends outfits from real-time weather data (OpenWeatherMap API) using Next.js, React, Tailwind CSS, and Firebase, with authentication, Firestore storage, and image uploads. Deployed on Vercel.",
     color: "bg-[hsl(188,94%,42%)]"
   },
   {
-    title: "Hardware Associate / Customer Service",
-    company: "RONA",
+    title: "Administrative Support Assistant",
+    company: "RONA, Calgary, AB",
     period: "Jun 2024 – Aug 2025",
-    description: "Delivered exceptional in-store customer service and product knowledge in tools, hardware, and seasonal departments. Assisted customers with DIY project guidance and managed POS transactions in a fast-paced retail environment.",
+    description: "Managed a team of 7, overseeing daily department operations, task assignments, and inventory management. Processed high-volume transactions and handled administrative workflows accurately and efficiently.",
     color: "bg-[hsl(203,89%,53%)]"
   },
   {
-    title: "Admin Intern",
-    company: "Equium Group",
-    period: "Apr – May 2024",
-    description: "Managed data entry processes and facilitated tenant communication systems to improve operational efficiency.",
+    title: "Administrative Assistant (Internship)",
+    company: "Equium Group, Calgary, AB",
+    period: "Apr 2024 – May 2024",
+    description: "Maintained structured documentation and handled sensitive data with confidentiality. Organized electronic filing systems to speed up document retrieval and coordinate maintenance and service requests.",
     color: "bg-[hsl(188,94%,42%)]"
   },
   {
-    title: "Social Media Manager",
-    company: "AMYgration",
-    period: "2023 – Present",
-    description: "Developing analytics-based content strategies and managing social media presence to increase engagement and reach.",
+    title: "Web Developer & IT Support (Hybrid)",
+    company: "Kundan Traders, India",
+    period: "Jun 2023 – May 2024",
+    description: "Delivered IT support for internal systems, resolving hardware and software issues for staff. Built and maintained the company website using HTML, CSS, JavaScript, and Tailwind CSS, designed layouts in Figma, and used Firebase for forms and data handling.",
     color: "bg-[hsl(203,89%,53%)]"
   }
 ];
