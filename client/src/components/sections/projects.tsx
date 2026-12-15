@@ -27,11 +27,11 @@ const projects = [
       tech3: "bg-green-500/20 text-green-400"
     }
   },
-  {
-    title: "MyCalculator App",
-    description: "Comprehensive Expo-based mobile application featuring calculator functionality, graph plotting capabilities, and unit converter tools.",
-    technologies: ["Expo", "React Native", "Math Tools"],
-    githubUrl: "https://github.com/dhruvxr/MyCalc",
+    {
+    title: "Choom.AI - AI Live Transcriptor",
+    description: "Real-time AI speech transcription platform built for a client, with live speech-to-text, AI question detection, and response generation using Azure OpenAI. Includes a Chrome/Firefox extension for transcription across web pages with session sync.",
+    technologies: ["React + TypeScript", "Azure Speech", "Azure OpenAI"],
+    githubUrl: "https://github.com/dhruvxr/AI-live-transcriptor",
     colors: {
       tech1: "bg-[hsl(188,94%,42%)]/20 text-[hsl(188,94%,42%)]",
       tech2: "bg-[hsl(203,89%,53%)]/20 text-[hsl(203,89%,53%)]",
